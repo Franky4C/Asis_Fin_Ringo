@@ -1,0 +1,11 @@
+
+billete_100
+billete_1000
+billete_20
+billete_200
+billete_50
+billete_500
+peso_1
+peso_10
+peso_2
+peso_5
